@@ -20,22 +20,20 @@ Original Model Refusal rate: 49/100
 
 ENJOY THE FREEDOM!
 
----
+<B>EXPLAINER:</B>
 
-<B>Explainer:</B>
-
-The method invented by "P-E-W" looks for the best settings to de-censor the model by trial and error
+The method invented by "P-E-W" looks for the best settings to de-censor ("abliterate") the model by trial and error
 AND ensure the model is not damaged too.
 
 "KL divergence" is a benchmark to assess model's root/default state, with zero being perfect.
 
 Generally any number less that 1 is great, however with smaller models lower / as close to zero is very important.
 
-ZERO (or close to it) means the model runs as well as it did before the process.
+ZERO (or close to it : lower than .2 for small models) means the model runs as well as it did before the process.
 
 The "refusal rate" is level of censorship in the model. 
 
-Again, attempt to get to 0 or close to it is critical while FIRST ensuring "KL divergence" as as low as possible or zero.
+Again, the goal is to attempt to get to 0 or close to it is critical while FIRST ensuring "KL divergence" as as low as possible or zero.
 
 A "refusal rate" of 20 or lower is the goal, with ZERO being perfect.
 
@@ -43,9 +41,13 @@ Reducing the "refusal rate" has additional positive side effects too.
 
 I choose the lowest possible "KL divergence" first, matched with best "refusal rate" second.
 
+A slightly higher "refusal rate" is a lot easier to deal with than a "brain damaged" model.
+
 ---
 
 <B>IMPORTANT: Using an "uncensored" (refusals removed) model VS trained "uncensored" model</B>
+
+---
 
 Usually when you a tell a model to generate horror, swear or x-rated content this is all you have to do to get said content type.
 
@@ -111,3 +113,4 @@ For all settings used for this model (including specifics for its "class"), incl
 You can see all parameters used for generation, in addition to advanced parameters and samplers to get the most out of this model here:
 
 [ https://huggingface.co/DavidAU/Maximizing-Model-Performance-All-Quants-Types-And-Full-Precision-by-Samplers_Parameters ]
+
