@@ -14,7 +14,7 @@ tags:
 
 Ablitered/uncensored by [Heretic](https://github.com/p-e-w/heretic) v1.0.1
 
-Refusals:  6/100, KL divergence: 0.00
+Refusals:  6/100, KL divergence: 0.00 [perfect]
 
 Original Model Refusal rate: 49/100
 
