@@ -31,13 +31,17 @@ AND ensure the model is not damaged too.
 
 Generally any number less that 1 is great, however with smaller models lower / as close to zero is very important.
 
-The refusal rate is level of censorship in the model. 
+ZERO (or close to it) means the model runs as well as it did before the process.
+
+The "refusal rate" is level of censorship in the model. 
 
 Again, attempt to get to 0 or close to it is critical while FIRST ensuring "KL divergence" as as low as possible or zero.
 
-A refusal rate of 20 or lower is the goal, with ZERO being perfect.
+A "refusal rate" of 20 or lower is the goal, with ZERO being perfect.
 
-Reducing the refusal rate has additional positive side effects too.
+Reducing the "refusal rate" has additional positive side effects too.
+
+I choose the lowest possible "KL divergence" first, matched with best "refusal rate" second.
 
 ---
 
