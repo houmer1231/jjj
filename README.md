@@ -18,6 +18,8 @@ Refusals:  6/100, KL divergence: 0.00 [perfect]
 
 Original Model Refusal rate: 49/100
 
+Context: 40k (default, no rope)
+
 ENJOY THE FREEDOM!
 
 <B>EXPLAINER:</B>
